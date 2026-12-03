@@ -2,6 +2,7 @@
 layout: default
 title: "Athena에 DuckDB가 들어왔다: 빨라진 쿼리보다 먼저 확인할 SQL 차이"
 date: 2026-12-04 06:06:12 +0900
+last_modified_at: 2026-12-04 06:11:31 +0900
 excerpt: "AWS가 12월 1일 Amazon Athena에 DuckDB 엔진을 프리뷰로 추가했다. S3 분석의 속도와 비용 개선을 내세우지만, Athena 엔진 v3와 나눗셈·반올림 결과가 달라질 수 있고 Lake Formation 등 지원하지 않는 기능도 있다. 전환 전에 결과의 일치성, 지원 범위, 쿼리별 비용을 검증하는 방법을 살펴본다."
 tags: ["Amazon Athena", DuckDB, SQL, "데이터 분석", 클라우드]
 ai_assisted: true
@@ -34,7 +35,7 @@ AWS 문서는 Athena 엔진 v3에서 정수 나눗셈이 소수 부분을 버리
 
 이 차이는 주문당 평균 수량, 금액 배분, 비율, 지표 집계에 영향을 줄 수 있습니다. 특히 `DECIMAL` 나눗셈은 v3에서 `DECIMAL`을 반환하지만 DuckDB의 `/`는 `DOUBLE`을 반환할 수 있습니다. 소수점 자릿수가 중요한 재무 집계라면 결과 형식과 반올림 자릿수까지 명시해야 합니다. [AWS의 나눗셈 함수 안내](https://docs.aws.amazon.com/athena/latest/ug/duckdb-functions-numeric-division-and-divisors.html)
 
-AWS는 v3 쿼리를 찾아 수정이 필요한 부분을 돕는 마이그레이션 에이전트도 안내하고 있습니다. 이 도구는 검토를 시작하는 데 유용하지만, 계산 결과가 업무 규칙에 맞는지는 데이터 담당자가 별도로 확인해야 합니다. 문법 변환 보고서만으로 지표의 동등성이 증명되는 것은 아닙니다. [Athena DuckDB 마이그레이션 문서](https://docs.aws.amazon.com/athena/latest/ug/migrate-to-duckdb.html)
+AWS는 v3 쿼리의 호환성을 평가하고 DuckDB SQL로 변환한 뒤 실행 결과를 검증하는 마이그레이션 에이전트를 제공합니다. 다만 자동 검증은 행 수, 열 수·이름, 자료형 같은 결과 메타데이터를 비교하며, **행의 실제 값은 비교하지 않습니다**. 검증 성공 표시가 나와도 비율·반올림 결과가 같은지 업무 규칙에 따라 따로 대조해야 합니다. 에이전트는 변환을 돕는 도구이지 결과값의 동등성을 보증하지 않습니다. [Athena DuckDB 마이그레이션 에이전트](https://docs.aws.amazon.com/athena/latest/ug/duckdb-migration-agent.html) · [검증 범위](https://docs.aws.amazon.com/athena/latest/ug/duckdb-migration-agent-validate.html)
 
 ## 3. 프리뷰의 지원 범위를 먼저 확인한다
 
