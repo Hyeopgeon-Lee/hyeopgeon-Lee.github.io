@@ -10,7 +10,7 @@ opensource_page: true
 <header class="research-hero">
   <p class="eyebrow">OPEN SOURCE CONTRIBUTIONS</p>
   <h1>오픈소스 기여</h1>
-  <p>빅데이터 처리, 데이터 엔지니어링, 데이터 교환 및 분석 기술의 실제 문제를 재현하고 수정하여 글로벌 오픈소스 프로젝트에 기여합니다.</p>
+  <p>빅데이터·데이터 엔지니어링 분야 오픈소스 버그 수정 내역</p>
   <div class="research-overview" aria-label="GitHub 기여 현황">
     <div><strong>{{ site.data.contributions.size }}</strong><span>등록된 PR</span></div>
     <div><strong>{{ snapshot.counts.open | default: "—" }}</strong><span>심사 중</span></div>
@@ -18,10 +18,7 @@ opensource_page: true
   </div>
 </header>
 
-<div class="publication-note" role="note">
-  <span aria-hidden="true">i</span>
-  <p>공개 GitHub PR의 제출·병합 상태를 매일 확인합니다. PR 제출은 프로젝트에 정식 반영된 기여와 구분됩니다. {% if snapshot.checked_at %}최근 확인: <time datetime="{{ snapshot.checked_at }}">{{ snapshot.checked_at | date: "%Y.%m.%d %H:%M" }} KST</time>.{% else %}상태를 확인할 수 없는 경우 원문 PR을 확인하세요.{% endif %}</p>
-</div>
+<p class="contribution-note">{% if snapshot.checked_at %}최근 갱신 <time datetime="{{ snapshot.checked_at }}">{{ snapshot.checked_at | date: "%Y.%m.%d %H:%M" }} KST</time>{% else %}상태 확인 필요{% endif %}</p>
 
 <section class="publication-year" aria-labelledby="contribution-title">
   <div class="publication-year__heading"><h2 id="contribution-title">기여 상세 내역</h2><a class="text-link" href="https://github.com/Hyeopgeon-Lee">GitHub 프로필 ↗</a></div>
@@ -42,5 +39,3 @@ opensource_page: true
     {% endfor %}
   </div>
 </section>
-
-<p class="contribution-note">프로젝트 로고는 각 프로젝트의 식별을 위해 사용했습니다. 모든 기여 내용은 연결된 공개 PR에서 확인할 수 있으며, 공식 운영진의 승인·직책을 의미하지 않습니다.</p>
