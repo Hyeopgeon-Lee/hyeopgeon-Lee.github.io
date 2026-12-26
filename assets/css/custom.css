@@ -2827,3 +2827,6 @@ a {
 .blog-topic h2 { scroll-margin-top: 7rem; }
 .blog-topic > p { margin: 0.55rem 0 1.2rem; }
 .hero-identity strong a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Long hyphenated/compound technical titles remain readable on small screens. */
+.post-card__title, .prose-content > h1 { overflow-wrap: anywhere; }

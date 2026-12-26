@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "오픈소스 버그 수정과 회귀 테스트: Spark·Airflow·Arrow·pandas·Sentence Transformers"
+title: "오픈소스 버그 수정과 회귀 테스트: Spark, Airflow, Arrow, pandas, Sentence Transformers"
 date: 2026-12-26 10:30:00 +0900
 tags: [오픈소스, 소프트웨어공학, 회귀테스트, 데이터엔지니어링]
 description: "5개 글로벌 오픈소스 프로젝트에 제출한 버그 수정 PR을 통해 재현 테스트, 수정 범위, 회귀 검증과 심사의 차이를 정리합니다."
