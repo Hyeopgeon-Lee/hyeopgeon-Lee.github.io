@@ -50,5 +50,18 @@
     "logo": "pandas.svg",
     "width": 210,
     "height": 280
+  },
+  {
+    "key": "sentence-transformers",
+    "name": "Sentence Transformers",
+    "repo": "huggingface/sentence-transformers",
+    "pr": 4745,
+    "field": "AI 임베딩 · 분산 학습",
+    "summary": "DDP 분산학습의 가중치 동기화 오류 수정",
+    "detail": "분산학습 시 손실함수의 분류·투영 계층 가중치가 프로세스별로 달라지는 문제를 초기 가중치와 누적 그래디언트의 동기화로 해결했습니다.",
+    "verification": "CPU 2개 프로세스의 가중치 일치 및 Tiny BERT 학습을 검증했으며, 로컬 회귀 테스트 71개가 통과했습니다.",
+    "logo": "sentence-transformers.png",
+    "width": 1024,
+    "height": 512
   }
 ]

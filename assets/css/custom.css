@@ -2789,6 +2789,13 @@ a {
 }
 
 /* Open source contributions — reuse research and expertise components. */
+@media (min-width: 1200px) {
+  .contribution-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .contribution-grid .contribution-card { padding-inline: 20px; }
+}
+@media (min-width: 761px) and (max-width: 1199px) {
+  .contribution-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .contribution-card .contribution-logo,
 .contribution-detail .contribution-logo {
   display: flex;
