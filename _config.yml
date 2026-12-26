@@ -77,6 +77,8 @@ nav:
     url: "/"
   - title: "연구실적"
     url: "/research/"
+  - title: "오픈소스 기여"
+    url: "/opensource/"
   - title: "교육"
     url: "/teaching/"
   - title: "기술 블로그"

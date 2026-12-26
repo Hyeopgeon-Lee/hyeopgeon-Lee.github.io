@@ -86,6 +86,8 @@ description: "한국폴리텍대학 서울강서캠퍼스 이협건 교수의 �
 </section>
 
 
+{% include contribution-home.html %}
+
 <section class="section-block education-bridge" aria-labelledby="education-bridge-title">
   <div class="section-heading">
     <div>

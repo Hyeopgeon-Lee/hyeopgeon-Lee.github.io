@@ -1,0 +1,54 @@
+[
+  {
+    "key": "spark",
+    "name": "Apache Spark",
+    "repo": "apache/spark",
+    "pr": 61793,
+    "field": "분산 데이터 처리 · SQL",
+    "summary": "상관 서브쿼리의 컬럼 참조 오류 수정",
+    "detail": "중복 제거 후 상관 EXISTS 서브쿼리를 실행할 때 발생하는 내부 오류를 해결하도록 SQL 최적화 단계의 컬럼 표현식 식별자 연결을 보완했습니다.",
+    "verification": "EXISTS·IN·NOT EXISTS 회귀 테스트를 추가했으며, 개인 포크의 전체 Build가 성공했습니다.",
+    "logo": "spark.png",
+    "width": 1200,
+    "height": 624
+  },
+  {
+    "key": "airflow",
+    "name": "Apache Airflow",
+    "repo": "apache/airflow",
+    "pr": 79758,
+    "field": "데이터 파이프라인 · 워크플로",
+    "summary": "ADBC 연결의 자동 커밋 동작 수정",
+    "detail": "ADBC 드라이버의 설정된 자동 커밋 모드가 레코드 조회와 연결 테스트에서도 적용되도록 연결 생성 및 조회 동작을 수정했습니다.",
+    "verification": "자동 커밋 전용 드라이버에 대한 회귀 검증 및 공식 AMD·CodeQL 검사 통과 이력이 있습니다.",
+    "logo": "airflow.svg",
+    "width": 155,
+    "height": 60
+  },
+  {
+    "key": "arrow",
+    "name": "Apache Arrow",
+    "repo": "apache/arrow",
+    "pr": 56370,
+    "field": "컬럼형 데이터 · Flight RPC",
+    "summary": "Flight 데이터 전송 압축 옵션 적용 오류 수정",
+    "detail": "GeneratorStream이 Table 또는 RecordBatchReader를 전송할 때 내부 스트림에 IPC 쓰기 옵션이 전달되지 않는 문제를 수정했습니다.",
+    "verification": "압축 설정을 적용한 세 가지 데이터 유형의 회귀 테스트를 검증했습니다.",
+    "logo": "arrow.png",
+    "width": 1200,
+    "height": 347
+  },
+  {
+    "key": "pandas",
+    "name": "pandas",
+    "repo": "pandas-dev/pandas",
+    "pr": 73220,
+    "field": "Python 데이터 분석 · JSON",
+    "summary": "JSON 읽기 시 부동소수점 자료형 보존",
+    "detail": "read_json에서 dtype=False를 지정한 경우 정수값처럼 보이는 부동소수점 데이터가 정수형으로 바뀌는 문제를 보완했습니다.",
+    "verification": "일반 64비트, Linux 32비트 및 Pyodide 환경을 검증했으며 공식 단위 테스트·코드 검사·문서·보안 CI 통과 이력이 있습니다.",
+    "logo": "pandas.svg",
+    "width": 210,
+    "height": 280
+  }
+]

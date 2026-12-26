@@ -2787,3 +2787,30 @@ a {
     flex-wrap: wrap;
   }
 }
+
+/* Open source contributions — reuse research and expertise components. */
+.contribution-card .contribution-logo,
+.contribution-detail .contribution-logo {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 62px;
+}
+.contribution-logo img { width: auto; max-width: 140px; height: auto; max-height: 56px; object-fit: contain; }
+.contribution-card h3 { margin-top: 18px; }
+.contribution-field { color: var(--text-soft); font-size: .78rem; font-weight: 700; }
+.contribution-card .contribution-field { margin-top: 12px; }
+.contribution-card-bottom { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; justify-content: space-between; margin-top: auto; padding-top: 20px; }
+.contribution-status { display: inline-block; border-radius: 999px; padding: 4px 10px; background: #eef1f5; color: #41536d; font-size: .75rem; font-weight: 700; line-height: 1.5; }
+.contribution-status--open { background: #fff3d8; color: #7a4900; }
+.contribution-status--merged { background: #e1f5e8; color: #17643a; }
+.contribution-note { font-size: .83rem; color: var(--text-soft); margin-top: 18px; }
+.opensource-page .contribution-detail { grid-template-columns: 145px minmax(0, 1fr); gap: 24px; }
+.contribution-detail-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 8px; }
+.contribution-pr-link { display: inline-block; padding-block: 10px; }
+@media (max-width: 560px) {
+  .site-nav { flex-wrap: wrap; justify-content: flex-end; }
+  .site-nav a { white-space: nowrap; }
+  .opensource-page .contribution-detail { grid-template-columns: 1fr; gap: 8px; }
+  .contribution-card .contribution-logo { height: 52px; }
+}

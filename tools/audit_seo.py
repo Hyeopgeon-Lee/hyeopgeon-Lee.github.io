@@ -88,7 +88,7 @@ def main():
     blog = html.fromstring(read('/blog/')[1], parser=html.HTMLParser(encoding='utf-8'))
     blog_links = {urllib.parse.urljoin(BASE, x) for x in blog.xpath('//a/@href')}
     if not set(posts) <= blog_links: errors.append('posts missing from blog HTML links')
-    required = [BASE+x for x in ['/','/about/','/research/','/teaching/','/blog/']]
+    required = [BASE+x for x in ['/','/about/','/research/','/opensource/','/teaching/','/blog/']]
     if not set(required) <= set(urls): errors.append('missing primary pages')
     robots = read('/robots.txt')
     if robots[0] != 200 or b'Sitemap: https://prof.k-bigdata.kr/sitemap.xml' not in robots[1]: errors.append('robots')
