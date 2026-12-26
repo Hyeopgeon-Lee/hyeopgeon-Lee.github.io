@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "오픈소스 기여 | 이협건 교수"
-description: "이협건 교수의 Apache Spark, Apache Airflow, Apache Arrow, pandas 오픈소스 버그 수정 기여 및 GitHub Pull Request 진행 현황"
+description: "이협건 교수의 Apache Spark, Apache Airflow, Apache Arrow, pandas, Sentence Transformers 오픈소스 버그 수정 기여 및 GitHub Pull Request 진행 현황"
 permalink: /opensource/
 opensource_page: true
 ---
@@ -10,7 +10,7 @@ opensource_page: true
 <header class="research-hero">
   <p class="eyebrow">OPEN SOURCE CONTRIBUTIONS</p>
   <h1>오픈소스 기여</h1>
-  <p>빅데이터·데이터 엔지니어링 분야 오픈소스 버그 수정 내역</p>
+  <p>빅데이터·데이터 엔지니어링·AI 분야 오픈소스 버그 수정 내역</p>
   <div class="research-overview" aria-label="GitHub 기여 현황">
     <div><strong>{{ site.data.contributions.size }}</strong><span>등록된 PR</span></div>
     <div><strong>{{ snapshot.counts.open | default: "—" }}</strong><span>심사 중</span></div>
