@@ -2,7 +2,7 @@
 {% assign website_id = '/#website' | absolute_url %}
 {% assign blog_id = '/blog/#blog' | absolute_url %}
 {% assign campus_id = 'https://www.kopo.ac.kr/kangseo/#organization' %}
-{% assign modified_date = site.data.seo_dates[page.path] | default: page.last_modified_at | default: page.date %}
+{% assign modified_date = site.data.seo_dates[page.path] | default: page.date | default: page.last_modified_at %}
 {% unless page.noindex %}
 <script type="application/ld+json">
 {
