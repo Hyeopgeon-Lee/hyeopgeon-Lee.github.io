@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Ingress-NGINX EOL(지원 종료) 발표: 무엇이 바뀌고, Gateway API로 어떻게 전환할까?"
+title: "Ingress-NGINX 지원 종료: Gateway API로 전환하는 방법"
 date: 2026-01-28
 tags: [Kubernetes, 클라우드, 네트워킹]
 author_profile: false
@@ -10,8 +10,10 @@ toc_sticky: true
 classes: wide
 description: "Ingress-NGINX 지원 종료에 따른 운영 위험과 Gateway API 전환 방향을 정리합니다. 대체 컨트롤러, 기능 차이와 단계적 마이그레이션 전략을 비교합니다."
 ---
-쿠버네티스 네트워크 진입점의 사실상 표준이던 **Ingress-NGINX가 2026년 3월 EOL(End-Of-Life)**을 맞이합니다.  
+쿠버네티스 네트워크 진입점의 사실상 표준이던 **Ingress-NGINX 프로젝트의 유지보수가 2026년 3월 24일 종료되었습니다.**
 이는 단순한 프로젝트 종료가 아니라, **클라우드 네이티브 네트워크 트래픽 관리의 패러다임 전환**을 의미합니다.
+
+2026년 12월 기준 기존 배포는 계속 동작할 수 있지만 신규 릴리스·버그 수정·보안 패치는 제공되지 않습니다. 종료 대상은 ingress-nginx 컨트롤러 프로젝트이며 Kubernetes Ingress API 자체나 별도 NGINX 컨트롤러 전체가 사라지는 것은 아닙니다.
 
 이 글에서는 **지원 종료의 의미**, **왜 이런 결정이 내려졌는지**, 그리고 **Gateway API 기반 전환 전략**과 **대안 Ingress 컨트롤러 비교**까지 자세히 정리합니다.
 
@@ -28,7 +30,7 @@ Kubernetes SIG Network와 Security Response Committee는 2025년 11월 공식 �
     - 보안 패치 및 CVE 대응 없음
     - 저장소는 읽기 전용(read-only) 상태 전환
 
-즉, **2026년 3월 이후에는 동작은 하지만 보안/운영 리스크가 빠르게 누적되는 상태**가 됩니다.  
+즉, **기존 배포는 동작하더라도 보안·운영 위험을 별도로 관리해야 하는 상태**가 되었습니다.
 장기간 운영 환경에서는 **치명적인 보안 공백**이 생길 수 있습니다.
 
 ---
@@ -218,3 +220,9 @@ Ingress-NGINX EOL은 단순한 종료가 아니라, **쿠버네티스 네트워�
 - https://gateway-api.sigs.k8s.io/
 - https://kubernetes.github.io/ingress-nginx/
 
+## 참고 자료
+
+- [Kubernetes 공식 지원 종료 확인](https://kubernetes.io/blog/2026/03/30/kubernetes-v1-36-sneak-peek/)
+- [Ingress2Gateway 1.0 전환 안내](https://kubernetes.io/blog/2026/03/20/ingress2gateway-1-0-release/)
+- [Kubernetes Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/)
+- [Kubernetes Ingress API](https://kubernetes.io/docs/concepts/services-networking/ingress/)

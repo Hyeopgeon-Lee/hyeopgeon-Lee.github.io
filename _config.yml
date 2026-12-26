@@ -24,9 +24,9 @@ seo:
 author:
   name: "이협건"
   url: "/about/"
-  job_title: "교수"
+  job_title: "교수·학과장"
   avatar: "/assets/images/profile.jpg"
-  bio: "한국폴리텍대학 서울강서캠퍼스 빅데이터소프트웨어공학과 교수"
+  bio: "한국폴리텍대학 서울강서캠퍼스 빅데이터소프트웨어공학과 교수·학과장, 컴퓨터공학 박사"
   affiliation: "한국폴리텍대학 서울강서캠퍼스 빅데이터소프트웨어공학과"
   location: "Seoul, South Korea"
   links:
@@ -75,6 +75,8 @@ defaults:
 nav:
   - title: "홈"
     url: "/"
+  - title: "교수소개"
+    url: "/about/"
   - title: "연구실적"
     url: "/research/"
   - title: "오픈소스 기여"

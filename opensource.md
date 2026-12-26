@@ -20,6 +20,8 @@ opensource_page: true
 
 <p class="contribution-note">{% if snapshot.checked_at %}최근 갱신 <time datetime="{{ snapshot.checked_at }}">{{ snapshot.checked_at | date: "%Y.%m.%d %H:%M" }} KST</time>{% else %}상태 확인 필요{% endif %}</p>
 
+<p class="contribution-note"><a href="{{ '/2026/12/26/open-source-regression-testing.html' | relative_url }}">버그 재현과 회귀 테스트 사례 읽기 →</a></p>
+
 <section class="publication-year" aria-labelledby="contribution-title">
   <div class="publication-year__heading"><h2 id="contribution-title">기여 상세 내역</h2><a class="text-link" href="https://github.com/Hyeopgeon-Lee">GitHub 프로필 ↗</a></div>
   <div class="publication-list">

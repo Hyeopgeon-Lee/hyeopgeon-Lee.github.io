@@ -45,7 +45,7 @@ AI Agent는 단순 답변이 아니라 아래를 반복합니다.
 - **Tools**: 실행 가능한 기능
 - **Context/Resources**: 판단에 필요한 데이터
 
-MCP는 이 둘을 표준화해서 제공합니다.  
+MCP는 도구와 리소스를 비롯해 프롬프트 템플릿 등 기능을 표준화합니다. 권한이나 보안 정책이 자동으로 보장되는 것은 아니며 호스트·서버의 인증, 접근 제어 및 승인 정책이 필요합니다.
 결과적으로 에이전트 코어 로직(계획/추론)과 외부 연동(실행/데이터 접근)을 분리할 수 있습니다.
 
 ---
@@ -289,3 +289,8 @@ MCP는 단순한 툴 호출 기능이 아니라, AI Agent를 실제 운영 환�
 결론적으로, 작은 실험은 Tool Calling만으로 충분할 수 있지만,  
 AI Agent를 제품/업무 시스템으로 확장하려면 MCP가 훨씬 강력한 기반이 됩니다.
 
+## 참고 자료
+
+- [MCP 공식 아키텍처](https://modelcontextprotocol.io/docs/learn/architecture)
+- [MCP 공식 프로토콜 명세](https://modelcontextprotocol.io/specification/2025-03-26/basic/index)
+- [OpenAI Function Calling](https://platform.openai.com/docs/guides/function-calling)

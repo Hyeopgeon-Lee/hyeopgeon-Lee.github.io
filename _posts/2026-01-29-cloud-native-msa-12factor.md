@@ -164,3 +164,9 @@ description: "클라우드 네이티브의 설계 원칙을 MSA와 12-Factor App
 > 클라우드 네이티브 구현의 출발점은 **도구가 아니라 설계 원칙**입니다.
 
 ---
+
+## 참고 자료
+
+- [The Twelve-Factor App](https://12factor.net/)
+- [CNCF Cloud Native Definition](https://github.com/cncf/toc/blob/main/DEFINITION.md)
+- [Kubernetes 개념](https://kubernetes.io/docs/concepts/)

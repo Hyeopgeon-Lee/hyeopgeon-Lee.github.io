@@ -7,9 +7,7 @@ def modified(paths):
     return value or None
 
 def main():
-    # Shared changes alter the article's structured data, author context or related links.
-    shared = ['_includes/head.html','_includes/seo-schema.html','_includes/post-footer.html',
-              '_layouts/default.html','_config.yml']
+    # Article modification dates follow their individual content files, not shared layout changes.
     tracked = subprocess.check_output(['git','ls-files','-z','*.md','*.html'],cwd=ROOT,encoding='utf-8').split('\0')[:-1]
     sources = [ROOT / p for p in tracked
                if not p.startswith(('_includes/','_layouts/'))
@@ -18,9 +16,13 @@ def main():
     for source in sources:
         if not source.is_file(): continue
         path = source.relative_to(ROOT).as_posix()
-        dependencies = [path,*shared]
+        dependencies = [path]
         if path in ('index.md','blog/index.md'):
             dependencies.append('_posts')
+        if path == 'blog/index.md':
+            dependencies.append('_data/blog_topics.yml')
+        if path in ('index.md','opensource.md'):
+            dependencies.append('_data/contributions.json')
         value = modified(dependencies)
         if value: metadata[path] = value
     target = ROOT / '_data/seo_dates.json'

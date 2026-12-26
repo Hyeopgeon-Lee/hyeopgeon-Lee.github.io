@@ -13,10 +13,10 @@ profile_page: true
     <div>
       <p class="author-page-role">한국폴리텍대학 서울강서캠퍼스</p>
       <h1>이협건 교수</h1>
-      <p class="author-page-department">빅데이터소프트웨어공학과</p>
+      <p class="author-page-department">빅데이터소프트웨어공학과 교수·학과장 · 숭실대학교 컴퓨터공학 박사</p>
       <p class="author-page-lead">AI·빅데이터·클라우드·소프트웨어공학을 직접 탐구하고 가르치며, 기술의 변화가 교육과 현장에 미치는 영향을 기록합니다.</p>
       <div class="author-page-actions">
-        <a class="button button--primary" href="{{ '/blog/' | relative_url }}">기술 글 읽기</a>
+        <a class="button button--primary" href="https://www.kopo.ac.kr/kangseo/content.do?menu=1549">학교 공식 교수소개</a>
         <a class="button" href="mailto:hglee67@kopo.ac.kr">이메일 문의</a>
       </div>
     </div>
@@ -40,6 +40,34 @@ profile_page: true
       <p><a href="{{ '/research/' | relative_url }}">연구 실적 보기 →</a></p>
       <p><a href="{{ '/opensource/' | relative_url }}">오픈소스 기여 보기 →</a></p>
       <p><a href="{{ '/teaching/' | relative_url }}">교육 활동 보기 →</a></p>
+    </article>
+  </section>
+
+  <section class="author-page-grid" aria-label="주요 경력과 연구 성과">
+    <article>
+      <span>CAREER</span>
+      <h2>학력·주요 경력</h2>
+      <ul>
+        <li>숭실대학교 컴퓨터공학 박사</li>
+        <li>한국폴리텍대학 서울강서캠퍼스 교수·학과장</li>
+        <li>한국정보처리학회 및 한국정보전자통신기술학회 이사</li>
+        <li>한국산업기술융합학회 편집위원</li>
+        <li>전 SK커뮤니케이션즈 매니저</li>
+        <li>전 한국지능정보사회진흥원 및 한국언론진흥재단 자문위원</li>
+      </ul>
+    </article>
+    <article>
+      <span>PUBLICATIONS &amp; AWARDS</span>
+      <h2>연구·저술 및 수상</h2>
+      <ul>
+        <li>ICNCT 2019 국제학술대회 최우수논문상</li>
+        <li>ICIECT 2018 국제학술대회 최우수논문상</li>
+        <li>학교 공식 소개 기준 국내외 학술지 논문 18편</li>
+        <li>빅데이터개론 외 저서 2권</li>
+        <li>한국연구재단 국가 R&amp;D 사업 총괄책임자 경력</li>
+      </ul>
+      <p><a href="{{ '/research/' | relative_url }}">공개 논문 목록 →</a></p>
+      <p><a href="https://www.kopo.ac.kr/kangseo/content.do?menu=1549">학교 공식 교수소개에서 경력 확인 ↗</a></p>
     </article>
   </section>
 

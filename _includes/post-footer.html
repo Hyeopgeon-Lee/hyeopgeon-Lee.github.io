@@ -2,7 +2,7 @@
   {% if page.ai_assisted %}
   <aside class="editorial-note" aria-label="작성 및 검토 안내">
     <strong>작성 및 검토 안내</strong>
-    <p>이 글은 AI를 활용해 자료 조사와 초안 정리를 보조하고, 이협건 교수가 출처 확인·기술 검토·최종 편집을 완료했습니다.</p>
+    <p>자료 조사와 초안 정리에 AI를 보조적으로 활용했습니다.</p>
   </aside>
   {% endif %}
 
@@ -35,6 +35,8 @@
     </div>
   </section>
 
+  {% capture topic_id %}{% include post-topic.html post=page %}{% endcapture %}
+  {% assign topic_id = topic_id | strip %}
   {% assign related_count = 0 %}
   {% capture related_urls %}|{{ page.url }}|{% endcapture %}
   <section class="related-posts" aria-labelledby="related-posts-title">
@@ -67,8 +69,10 @@
       {% endif %}
       {% if related_count < 3 %}
         {% for candidate in site.posts %}
+          {% capture candidate_topic %}{% include post-topic.html post=candidate %}{% endcapture %}
+          {% assign candidate_topic = candidate_topic | strip %}
           {% unless related_urls contains candidate.url %}
-            {% if related_count < 3 %}
+            {% if related_count < 3 and candidate_topic == topic_id %}
               <li>
                 <a href="{{ candidate.url | relative_url }}">
                   <span>{{ candidate.date | date: '%Y.%m.%d' }}</span>
@@ -82,5 +86,6 @@
         {% endfor %}
       {% endif %}
     </ul>
+    <p><a class="text-link" href="{{ '/blog/' | relative_url }}#{{ topic_id }}">같은 주제의 기술 글 더 보기 →</a></p>
   </section>
 </footer>

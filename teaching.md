@@ -9,8 +9,8 @@ teaching_page: true
 <header class="teaching-hero">
   <div class="teaching-hero__copy">
     <p class="eyebrow">TEACHING &amp; EDUCATION</p>
-    <h1>배운 기술이<br><span>현장의 역량이 되도록</span></h1>
-    <p>이론을 이해하는 데서 멈추지 않고, 학습자가 직접 설계하고 구현한 결과물로 성장 과정을 증명할 수 있도록 교육합니다.</p>
+    <h1>AI·데이터·클라우드 교육<br><span>실습과 프로젝트 중심</span></h1>
+    <p>배운 기술이 현장의 역량이 되도록, 학습자가 직접 설계하고 구현한 결과물로 성장 과정을 증명할 수 있도록 교육합니다.</p>
   </div>
   <div class="teaching-overview" aria-label="교육 활동 요약">
     <div><strong>2020–</strong><span>서울시 교원·학생 AI 및 빅데이터 교육</span></div>
@@ -25,7 +25,7 @@ teaching_page: true
       <p class="eyebrow">COURSES &amp; PRACTICE</p>
       <h2 id="courses-title">주요 담당 교과·실습 분야</h2>
     </div>
-    <p>대학 수업과 공개 실습 저장소를 바탕으로 정리한 주요 교육 분야입니다.</p>
+    <p>대학 수업과 공개 실습 저장소를 바탕으로 정리한 교육 분야입니다. 학습자는 데이터 수집·처리, 모델 적용, API 설계, 배포를 연결하는 프로젝트를 수행할 수 있도록 단계별 실습을 진행합니다.</p>
   </div>
 
   <div class="course-grid">

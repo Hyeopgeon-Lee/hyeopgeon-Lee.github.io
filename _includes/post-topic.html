@@ -1,0 +1,8 @@
+{%- assign tags = include.post.tags | join: '|' | downcase | replace: ' ', '' -%}
+{%- if tags contains '데이터엔지니어링' or tags contains '데이터분석' or tags contains '빅데이터' or tags contains '데이터베이스' or tags contains 'duckdb' or tags contains 'postgresql' or tags contains '데이터레이크' -%}data
+{%- elsif tags contains 'devsecops' or tags contains '공급망' or tags contains 'appsec' or tags contains 'tls' or tags contains '회귀테스트' or tags contains 'github' or tags contains 'devops' and tags contains '소프트웨어공학' -%}software
+{%- elsif tags contains 'kubernetes' or tags contains '클라우드네이티브' or tags contains 'msa' or tags contains '서버리스' or tags contains 'cloudstorage' or tags contains '네트워킹' or tags contains 'gke' -%}cloud
+{%- elsif tags contains 'ai' or tags contains 'llm' or tags contains 'mcp' or tags contains '에이전트' or tags contains 'gemini' or tags contains 'anthropic' -%}ai
+{%- elsif tags contains '클라우드' or tags contains 'aws' -%}cloud
+{%- else -%}software
+{%- endif -%}

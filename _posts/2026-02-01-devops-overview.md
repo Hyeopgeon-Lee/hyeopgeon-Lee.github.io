@@ -176,3 +176,9 @@ DevOps는 유행어가 아닙니다.
 
 클라우드·빅데이터·AI 서비스가 중심이 된 지금,  
 DevOps는 **선택이 아니라 기본 역량**이 되고 있습니다.
+
+## 참고 자료
+
+- [AWS DevOps 소개](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/welcome.html)
+- [GitHub Actions 문서](https://docs.github.com/en/actions)
+- [Kubernetes 개념](https://kubernetes.io/docs/concepts/)

@@ -20,7 +20,8 @@
     },
     {
       "@type": "Person", "@id": {{ person_id | jsonify }},
-      "name": {{ site.author.name | jsonify }}, "jobTitle": "교수",
+      "name": {{ site.author.name | jsonify }}, "jobTitle": {{ site.author.job_title | jsonify }},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "숭실대학교"},
       "url": {{ '/about/' | absolute_url | jsonify }},
       "description": {{ site.author.bio | jsonify }},
       "image": {{ site.author.avatar | absolute_url | jsonify }},

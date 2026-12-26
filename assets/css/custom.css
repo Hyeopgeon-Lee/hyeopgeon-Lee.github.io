@@ -2821,3 +2821,9 @@ a {
   .opensource-page .contribution-detail { grid-template-columns: 1fr; gap: 8px; }
   .contribution-card .contribution-logo { height: 52px; }
 }
+
+/* Topic sections reuse the existing blog heading and post-card styles. */
+.blog-topic { margin-top: 2.75rem; scroll-margin-top: 7rem; }
+.blog-topic h2 { scroll-margin-top: 7rem; }
+.blog-topic > p { margin: 0.55rem 0 1.2rem; }
+.hero-identity strong a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }

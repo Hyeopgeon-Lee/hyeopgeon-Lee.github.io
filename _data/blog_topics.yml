@@ -1,0 +1,12 @@
+- id: ai
+  title: 인공지능 · AI 에이전트
+  description: 생성형 AI, LLM, 검색 증강 생성 및 AI 에이전트의 설계·운영을 다룹니다.
+- id: data
+  title: 빅데이터 · 데이터 엔지니어링
+  description: 분산 처리, SQL, 데이터베이스와 데이터 파이프라인의 기술을 살펴봅니다.
+- id: cloud
+  title: 클라우드 · Kubernetes
+  description: 컨테이너, 클라우드 네이티브, MSA, 서비스 네트워킹과 플랫폼 운영을 다룹니다.
+- id: software
+  title: 소프트웨어공학 · DevOps
+  description: 개발 자동화, 지속적 통합과 배포, 회귀 테스트, 공급망 보안과 오픈소스 개발을 다룹니다.
