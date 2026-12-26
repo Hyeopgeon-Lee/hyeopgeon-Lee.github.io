@@ -2836,3 +2836,6 @@ a {
   .site-nav { display: grid; grid-template-columns: repeat(3, max-content); align-items: center; justify-items: stretch; gap: 0 2px; }
   .site-nav a { text-align: center; }
 }
+
+/* Keep long citation URLs within the reading column; code and tables retain their own scroll. */
+.prose-content p, .prose-content li, .prose-content a { overflow-wrap: anywhere; }
