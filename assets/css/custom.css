@@ -2847,3 +2847,6 @@ a {
   .education-outcome { align-items: flex-start; flex-direction: column; }
   .outcome-actions { max-width: 100%; flex-wrap: wrap; }
 }
+
+/* Match the existing teaching primary CTA contrast in the professor introduction. */
+.author-page-actions .button--primary, .author-page-actions .button--primary:visited, .author-page-actions .button--primary:hover, .author-page-actions .button--primary:focus-visible { color: #fff; }
