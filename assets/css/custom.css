@@ -2839,3 +2839,11 @@ a {
 
 /* Keep long citation URLs within the reading column; code and tables retain their own scroll. */
 .prose-content p, .prose-content li, .prose-content a { overflow-wrap: anywhere; }
+
+/* At tablet widths, teaching needs the existing single-column hero and CTA layout. */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .teaching-hero { grid-template-columns: 1fr; gap: 36px; padding: 50px 36px 42px; }
+  .teaching-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .education-outcome { align-items: flex-start; flex-direction: column; }
+  .outcome-actions { max-width: 100%; flex-wrap: wrap; }
+}
