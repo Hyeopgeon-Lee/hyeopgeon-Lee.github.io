@@ -38,6 +38,7 @@ profile_page: true
       <h2>연구·교육 활동</h2>
       <p>전공 수업과 프로젝트 지도를 통해 학생들이 실제 문제를 데이터와 소프트웨어로 해결하고, 취업 포트폴리오까지 완성하도록 돕고 있습니다.</p>
       <p><a href="{{ '/research/' | relative_url }}">연구 실적 보기 →</a></p>
+      <p><a href="{{ '/opensource/' | relative_url }}">오픈소스 기여 보기 →</a></p>
       <p><a href="{{ '/teaching/' | relative_url }}">교육 활동 보기 →</a></p>
     </article>
   </section>

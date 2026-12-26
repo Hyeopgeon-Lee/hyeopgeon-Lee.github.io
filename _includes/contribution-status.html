@@ -1,0 +1,2 @@
+{% assign record = site.data.contribution_status.records[include.item.key] %}
+<span class="contribution-status contribution-status--{{ record.state | default: 'unknown' | escape }}">{% case record.state %}{% when 'merged' %}병합 완료{% when 'open' %}PR 심사 중{% when 'closed' %}종료 · 미병합{% else %}상태 확인 필요{% endcase %}</span>

@@ -9,7 +9,7 @@
 {% if page.url == '/' %}
   {% assign is_home = true %}
 {% endif %}
-<body class="{% if is_home %}home-page{% elsif page.date %}post-page{% elsif page.research_page %}sub-page research-page{% elsif page.teaching_page %}sub-page teaching-page{% else %}sub-page{% endif %}">
+<body class="{% if is_home %}home-page{% elsif page.date %}post-page{% elsif page.opensource_page %}sub-page research-page opensource-page{% elsif page.research_page %}sub-page research-page{% elsif page.teaching_page %}sub-page teaching-page{% else %}sub-page{% endif %}">
   <a class="skip-link" href="#main">본문 바로가기</a>
 
   <header class="site-header">
@@ -66,6 +66,7 @@
       <div class="footer-links" aria-label="관련 링크">
         <a href="{{ '/about/' | relative_url }}">소개</a>
         <a href="{{ '/research/' | relative_url }}">연구실적</a>
+        <a href="{{ '/opensource/' | relative_url }}">오픈소스 기여</a>
         <a href="{{ '/teaching/' | relative_url }}">교육</a>
         <a href="{{ '/blog/' | relative_url }}">기술 블로그</a>
         <a href="{{ '/feed.xml' | relative_url }}">RSS</a>

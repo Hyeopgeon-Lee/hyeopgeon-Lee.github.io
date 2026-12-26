@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-26T09:06:14+09:00",
+  "counts": {
+    "open": 4,
+    "merged": 0,
+    "closed": 0
+  },
+  "records": {
+    "spark": {
+      "state": "open",
+      "created_at": "2026-12-24T14:17:11+09:00",
+      "merged_at": null
+    },
+    "airflow": {
+      "state": "open",
+      "created_at": "2026-12-24T16:33:45+09:00",
+      "merged_at": null
+    },
+    "arrow": {
+      "state": "open",
+      "created_at": "2026-12-24T20:44:31+09:00",
+      "merged_at": null
+    },
+    "pandas": {
+      "state": "open",
+      "created_at": "2026-12-25T09:54:19+09:00",
+      "merged_at": null
+    }
+  }
+}
