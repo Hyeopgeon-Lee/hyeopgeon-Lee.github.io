@@ -39,7 +39,7 @@ class ModificationDates(unittest.TestCase):
                 prepare_seo.main()
             dates = json.loads((root / "_data/seo_dates.json").read_text())
             self.assertEqual(dates["_posts/a.md"][:10], "2026-01-03")
-            self.assertEqual(dates["_posts/b.md"][:10], "2026-01-01")
+            self.assertNotIn("_posts/b.md", dates)  # no edits: use publication date from front matter
             self.assertEqual(dates["about.md"][:10], "2026-01-01")
             self.assertEqual(dates["blog/index.md"][:10], "2026-01-03")
             self.assertEqual(dates["index.md"][:10], "2026-01-04")

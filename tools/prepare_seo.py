@@ -2,8 +2,9 @@
 import datetime, json, pathlib, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-def modified(paths):
-    value = subprocess.check_output(['git','log','-1','--format=%cI','--',*paths],cwd=ROOT,text=True).strip()
+def modified(paths, content_edit_only=False):
+    filters = ["--diff-filter=M"] if content_edit_only else []
+    value = subprocess.check_output(['git','log','-1','--format=%cI',*filters,'--',*paths],cwd=ROOT,text=True).strip()
     return value or None
 
 def main():
@@ -23,7 +24,9 @@ def main():
             dependencies.append('_data/blog_topics.yml')
         if path in ('index.md','opensource.md'):
             dependencies.append('_data/contributions.json')
-        value = modified(dependencies)
+        value = modified(dependencies, content_edit_only=path.startswith('_posts/'))
+        # An imported post with no recorded content edit uses its original front-matter publication date.
+        # The importer commit is not proof that the article itself was revised that day.
         if value: metadata[path] = value
     target = ROOT / '_data/seo_dates.json'
     target.parent.mkdir(exist_ok=True)
