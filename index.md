@@ -7,7 +7,7 @@ description: "한국폴리텍대학 서울강서캠퍼스 이협건 교수의 �
 <section class="landing-hero" aria-labelledby="hero-title">
   <div class="hero-copy">
     <p class="eyebrow">AI · CLOUD · BIG DATA · SOFTWARE ENGINEERING</p>
-    <h1 id="hero-title">이협건 교수<br><span>AI·빅데이터 연구와 교육</span></h1>
+    <h1 id="hero-title">이협건 교수<br><span>AI·빅데이터 <span class="hero-phrase">연구와 교육</span></span></h1>
     <p class="hero-lead">기술을 연구하고, 가르치고, 기록합니다. 현장의 기술을 교육으로 연결하고, 학생들의 가능성을 실무 역량으로 바꿉니다.</p>
 
     <div class="hero-identity">

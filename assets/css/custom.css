@@ -2830,3 +2830,9 @@ a {
 
 /* Long hyphenated/compound technical titles remain readable on small screens. */
 .post-card__title, .prose-content > h1 { overflow-wrap: anywhere; }
+
+.hero-phrase { display: inline-block; white-space: nowrap; }
+@media (max-width: 560px) {
+  .site-nav { display: grid; grid-template-columns: repeat(3, max-content); align-items: center; justify-items: stretch; gap: 0 2px; }
+  .site-nav a { text-align: center; }
+}
