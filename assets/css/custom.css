@@ -2821,3 +2821,32 @@ a {
   .opensource-page .contribution-detail { grid-template-columns: 1fr; gap: 8px; }
   .contribution-card .contribution-logo { height: 52px; }
 }
+
+/* Topic sections reuse the existing blog heading and post-card styles. */
+.blog-topic { margin-top: 2.75rem; scroll-margin-top: 7rem; }
+.blog-topic h2 { scroll-margin-top: 7rem; }
+.blog-topic > p { margin: 0.55rem 0 1.2rem; }
+.hero-identity strong a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Long hyphenated/compound technical titles remain readable on small screens. */
+.post-card__title, .prose-content > h1 { overflow-wrap: anywhere; }
+
+.hero-phrase { display: inline-block; white-space: nowrap; }
+@media (max-width: 560px) {
+  .site-nav { display: grid; grid-template-columns: repeat(3, max-content); align-items: center; justify-items: stretch; gap: 0 2px; }
+  .site-nav a { text-align: center; }
+}
+
+/* Keep long citation URLs within the reading column; code and tables retain their own scroll. */
+.prose-content p, .prose-content li, .prose-content a { overflow-wrap: anywhere; }
+
+/* At tablet widths, teaching needs the existing single-column hero and CTA layout. */
+@media (min-width: 761px) and (max-width: 1000px) {
+  .teaching-hero { grid-template-columns: 1fr; gap: 36px; padding: 50px 36px 42px; }
+  .teaching-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .education-outcome { align-items: flex-start; flex-direction: column; }
+  .outcome-actions { max-width: 100%; flex-wrap: wrap; }
+}
+
+/* Match the existing teaching primary CTA contrast in the professor introduction. */
+.author-page-actions .button--primary, .author-page-actions .button--primary:visited, .author-page-actions .button--primary:hover, .author-page-actions .button--primary:focus-visible { color: #fff; }

@@ -5,10 +5,10 @@ date: 2026-02-02
 tags: [클라우드, MSA, API]
 description: "클라우드 네이티브와 마이크로서비스에서 API Gateway가 필요한 이유를 설명합니다. 라우팅, 인증, 트래픽 제어와 관측 기능의 역할 및 도입 조건을 정리합니다."
 ---
-## MSA 시대의 필수 인프라 이해하기
+## MSA의 API 진입점 이해하기
 
 클라우드 네이티브(Cloud Native)는 단순히 **“서버를 클라우드에 올린다”**는 의미가 아닙니다.  
-**MSA, 컨테이너 & Kubernetes, CI/CD, 자동 확장, 복원력**이 결합된 **새로운 운영 패러다임**이며, 이 구조의 중심에는 반드시 **API Gateway**가 등장합니다.
+**MSA, 컨테이너 & Kubernetes, CI/CD, 자동 확장, 복원력**이 결합된 **새로운 운영 패러다임**이며, 이 구조에서 외부 API 정책을 중앙화할 필요가 있을 때 **API Gateway**를 고려합니다.
 
 > **핵심 요약:** API Gateway는 클라우드 네이티브 환경에서 **트래픽·보안·정책을 중앙에서 통제하는 관문**입니다.
 
@@ -44,7 +44,7 @@ API Gateway
 
 API Gateway는 **클라이언트와 내부 마이크로서비스 사이의 단일 진입점(Single Entry Point)**입니다.
 
-- 모든 외부 요청을 Gateway가 먼저 수신
+- Gateway에서 처리하도록 구성된 외부 요청을 수신
 - 내부 서비스 구조는 외부에 노출되지 않음
 
 **한 문장 요약**
@@ -110,16 +110,16 @@ API Gateway는 **클라이언트와 내부 마이크로서비스 사이의 단�
 
 ## ✅ 5. API Gateway는 “MSA 전용”인가?
 
-❌ 아닙니다. 하지만 **MSA에서 없으면 안 되는 존재**입니다.
+아닙니다. MSA에서도 외부 접근 패턴과 필요한 정책에 따라 선택할 수 있습니다.
 
 | 아키텍처 | API Gateway 필요성 |
 | --- | --- |
 | Monolith | 낮음 |
 | SOA | 중 |
 | MSA | 매우 높음 |
-| Serverless | 필수 |
+| Serverless | 외부 HTTP API 및 정책 필요에 따라 선택 |
 
-특히 **Serverless + MSA + Kubernetes** 조합에서는 Gateway 없이는 운영이 거의 불가능합니다.
+서버리스나 Kubernetes 서비스에서도 로드 밸런서, Ingress, Gateway API 등 요구에 맞는 진입점 구성을 선택할 수 있습니다.
 
 ---
 
@@ -135,10 +135,10 @@ API Gateway는 **클라이언트와 내부 마이크로서비스 사이의 단�
 | 관측성 | 약함 | 강함 |
 
 📌 실무에서는 보통
-- **Ingress → 내부 트래픽**
+- **Ingress → 클러스터 외부 HTTP(S) 요청 라우팅**
 - **API Gateway → 외부 트래픽**
 
-으로 분리하는 구조가 일반적입니다.
+으로 분리하는 구조가 가능하지만 구현 및 배포 방식에 따라 역할이 달라집니다.
 
 ---
 
@@ -187,4 +187,11 @@ API Gateway는 단순한 라우터가 아닙니다.
 **클라우드 네이티브 환경에서 보안·트래픽·정책·운영을 하나로 묶는 핵심 인프라**입니다.
 
 MSA를 도입하면서 API Gateway를 고려하지 않는다면,  
-그 아키텍처는 아직 완성되지 않았다고 볼 수 있습니다.
+필요한 라우팅, 인증, 트래픽 제어 요구사항을 다른 구성으로 충족할 수 있는지 확인해야 합니다.
+
+## 참고 자료
+
+- [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+- [Kubernetes Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/)
+- [AWS API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+- [Spring Cloud Gateway](https://docs.spring.io/spring-cloud-gateway/reference/)

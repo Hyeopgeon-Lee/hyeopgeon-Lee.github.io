@@ -11,17 +11,35 @@ permalink: /blog/
   <p>AI, 클라우드, 빅데이터, 소프트웨어 엔지니어링을 직접 탐구하고 가르치며 정리한 기록입니다.</p>
 </div>
 
+<nav class="author-page-links" aria-label="기술 주제 탐색">
+  {% for topic in site.data.blog_topics %}
+    <a href="#{{ topic.id }}">{{ topic.title }}</a>
+  {% endfor %}
+</nav>
+
 <div class="blog-list-heading">
-  <h2>전체 글</h2>
+  <h2>주제별 전체 글</h2>
   <span>{{ site.posts | size }} Articles</span>
 </div>
 
-{% for post in site.posts %}
-<div class="post-card">
-  <a class="post-card__title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  <div class="post-card__meta">{{ post.date | date: "%Y-%m-%d" }}</div>
-  {% if post.excerpt %}
-  <div class="post-card__excerpt">{{ post.excerpt | strip_html | truncate: 180 }}</div>
-  {% endif %}
-</div>
+{% for topic in site.data.blog_topics %}
+<section aria-labelledby="{{ topic.id }}" class="blog-topic">
+  <div class="blog-list-heading">
+    <h2 id="{{ topic.id }}">{{ topic.title }}</h2>
+  </div>
+  <p>{{ topic.description }}</p>
+  {% for post in site.posts %}
+    {% capture category %}{% include post-topic.html post=post %}{% endcapture %}
+    {% assign category = category | strip %}
+    {% if category == topic.id %}
+    <div class="post-card">
+      <a class="post-card__title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <div class="post-card__meta">{{ post.date | date: "%Y-%m-%d" }}</div>
+      {% if post.excerpt %}
+      <div class="post-card__excerpt">{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</div>
+      {% endif %}
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
 {% endfor %}

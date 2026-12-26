@@ -2,7 +2,7 @@
 {% assign website_id = '/#website' | absolute_url %}
 {% assign blog_id = '/blog/#blog' | absolute_url %}
 {% assign campus_id = 'https://www.kopo.ac.kr/kangseo/#organization' %}
-{% assign modified_date = site.data.seo_dates[page.path] | default: page.last_modified_at | default: page.date %}
+{% assign modified_date = site.data.seo_dates[page.path] | default: page.date | default: page.last_modified_at %}
 {% unless page.noindex %}
 <script type="application/ld+json">
 {
@@ -20,7 +20,8 @@
     },
     {
       "@type": "Person", "@id": {{ person_id | jsonify }},
-      "name": {{ site.author.name | jsonify }}, "jobTitle": "교수",
+      "name": {{ site.author.name | jsonify }}, "jobTitle": {{ site.author.job_title | jsonify }},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "숭실대학교"},
       "url": {{ '/about/' | absolute_url | jsonify }},
       "description": {{ site.author.bio | jsonify }},
       "image": {{ site.author.avatar | absolute_url | jsonify }},

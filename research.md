@@ -11,7 +11,7 @@ research_page: true
   <h1>연구실적</h1>
   <p>빅데이터 처리와 인공지능, 스마트 팩토리, 디지털트윈을 중심으로 수행한 2015년 이후의 학술지 논문입니다.</p>
   <div class="research-overview" aria-label="연구실적 요약">
-    <div><strong>14</strong><span>Journal Articles</span></div>
+    <div><strong>14</strong><span>공개 확인 논문</span></div>
     <div><strong>2017–2026</strong><span>Publication Years</span></div>
     <div><strong>4</strong><span>Research Themes</span></div>
   </div>
@@ -19,7 +19,7 @@ research_page: true
 
 <div class="publication-note" role="note">
   <span aria-hidden="true">i</span>
-  <p>학술대회 발표 논문은 제외했습니다. 논문 제목을 선택하면 KCI, KISS, DBpia 또는 학술지 원문 페이지에서 상세 정보를 확인할 수 있습니다.</p>
+  <p>학교 공식 교수소개에는 국내외 학술지 논문 18편이 등재되어 있으며, 이 페이지는 원문 또는 서지정보 링크를 확인한 2017–2026년 학술지 논문 14편을 정리했습니다. 학술대회 발표 논문은 제외했습니다. <a href="https://www.kopo.ac.kr/kangseo/content.do?menu=1549">학교 공식 교수소개 ↗</a></p>
 </div>
 
 <section class="publication-year" aria-labelledby="year-2026">
