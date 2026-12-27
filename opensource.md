@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "오픈소스 기여 | 이협건 교수"
-description: "이협건 교수의 Apache Spark, Apache Airflow, Apache Arrow, pandas, Sentence Transformers, vLLM 오픈소스 버그 수정 기여 및 GitHub Pull Request 진행 현황"
+description: "이협건 교수의 Apache Spark, Apache Airflow, Apache Arrow, pandas, Sentence Transformers, vLLM, Triton 오픈소스 버그 수정 기여 및 GitHub Pull Request 진행 현황"
 permalink: /opensource/
 opensource_page: true
 ---
