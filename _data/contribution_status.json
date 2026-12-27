@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-26T10:13:21+09:00",
+  "checked_at": "2026-12-27T11:11:57+09:00",
   "counts": {
-    "open": 5,
+    "open": 6,
     "merged": 0,
     "closed": 0
   },
@@ -29,6 +29,11 @@
     "sentence-transformers": {
       "state": "open",
       "created_at": "2026-12-26T10:10:08+09:00",
+      "merged_at": null
+    },
+    "vllm": {
+      "state": "open",
+      "created_at": "2026-12-27T11:03:04+09:00",
       "merged_at": null
     }
   }
