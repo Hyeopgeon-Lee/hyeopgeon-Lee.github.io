@@ -76,5 +76,18 @@
     "logo": "vllm.png",
     "width": 3000,
     "height": 860
+  },
+  {
+    "key": "triton",
+    "name": "Triton",
+    "repo": "triton-lang/triton",
+    "pr": 13435,
+    "field": "GPU 컴파일러 · 커널 최적화",
+    "summary": "Gluon 자동 레이아웃 추론 오류 수정",
+    "detail": "분할·전치·형상 변환을 조합한 정상 GPU 프로그램에서 자동 레이아웃 추론이 실패하는 문제를 수정했습니다. 실제 레이아웃 선택과 표현 변환의 우선순위를 구분하도록 보완했습니다.",
+    "verification": "원본 오류를 재현하고 수정 후 MLIR 테스트 319개 및 RTX PRO 6000 Blackwell 출력 검증 8개를 통과했습니다. AMD는 교차 컴파일을 확인했으며 전체 GPU 테스트와 전체 pre-commit은 미완료입니다.",
+    "logo": "triton.png",
+    "width": 640,
+    "height": 728
   }
 ]
