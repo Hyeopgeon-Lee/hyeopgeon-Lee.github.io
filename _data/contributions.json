@@ -63,5 +63,18 @@
     "logo": "sentence-transformers.png",
     "width": 1024,
     "height": 512
+  },
+  {
+    "key": "vllm",
+    "name": "vLLM",
+    "repo": "vllm-project/vllm",
+    "pr": 78164,
+    "field": "LLM 추론 · GPU 커널",
+    "summary": "MoE 정규화 연산 오버플로 오류 수정",
+    "detail": "GPU의 FP32 제곱합 오버플로로 인해 유한 입력의 정상 출력이 0이 되는 문제를, 영향을 받은 라우트만 스케일링해 재계산하도록 수정했습니다.",
+    "verification": "RTX PRO 6000 Blackwell에서 수치 정확도 273개, Triton 회귀 18개 및 극단값 검증 42개 조건을 통과했습니다. 전체 모델·ROCm 검증은 별도입니다.",
+    "logo": "vllm.png",
+    "width": 3000,
+    "height": 860
   }
 ]
