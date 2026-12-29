@@ -32,6 +32,7 @@ opensource_page: true
       <div>
         <div class="contribution-detail-top"><span class="contribution-field">{{ item.field | escape }}</span>{% include contribution-status.html item=item %}</div>
         <h3>{{ item.name | escape }} · {{ item.summary | escape }}</h3>
+        <p class="publication-authors contribution-description">{{ item.description | escape }}</p>
         <p class="publication-authors">{{ item.detail | escape }}</p>
         <p class="publication-source"><strong>검증 이력:</strong> {{ item.verification | escape }}</p>
         {% if record.created_at %}<p class="publication-source">PR 제출 {{ record.created_at | date: "%Y.%m.%d" }}{% if record.state == 'merged' and record.merged_at %} · 병합 {{ record.merged_at | date: "%Y.%m.%d" }}{% endif %}</p>{% endif %}

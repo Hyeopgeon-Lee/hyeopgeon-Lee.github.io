@@ -11,7 +11,8 @@
     <article class="expertise-card contribution-card">
       <div class="contribution-logo"><img src="{{ '/assets/images/contributions/' | append: item.logo | relative_url }}" alt="" width="{{ item.width }}" height="{{ item.height }}" loading="lazy" decoding="async"></div>
       <h3>{{ item.name | escape }}</h3>
-      <p>{{ item.summary | escape }}</p>
+      <p class="contribution-description">{{ item.description | escape }}</p>
+      <p class="contribution-summary"><strong>{{ item.summary | escape }}</strong></p>
       <span class="contribution-field">{{ item.field | escape }}</span>
       <div class="contribution-card-bottom">{% include contribution-status.html item=item %}
         <a class="text-link" href="https://github.com/{{ item.repo }}/pull/{{ item.pr }}" aria-label="{{ item.name | escape }} PR #{{ item.pr }} 보기">#{{ item.pr }} ↗</a>

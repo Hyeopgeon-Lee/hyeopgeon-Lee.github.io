@@ -2805,6 +2805,7 @@ a {
 }
 .contribution-logo img { width: auto; max-width: 140px; height: auto; max-height: 56px; object-fit: contain; }
 .contribution-card h3 { margin-top: 18px; }
+.contribution-card .contribution-summary { margin-top: 10px; color: var(--navy); }
 .contribution-field { color: var(--text-soft); font-size: .78rem; font-weight: 700; }
 .contribution-card .contribution-field { margin-top: 12px; }
 .contribution-card-bottom { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; justify-content: space-between; margin-top: auto; padding-top: 20px; }
