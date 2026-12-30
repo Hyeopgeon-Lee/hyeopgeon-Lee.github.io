@@ -106,7 +106,7 @@
     "description": "다양한 환경에서 AI 모델을 빠르게 실행하는 Microsoft의 추론 엔진",
     "summary": "CUDA Resize의 영역 지정(ROI) 처리 오류 수정",
     "detail": "CUDA Resize에서 상수 ROI가 캐시된 경우 의도한 영역 대신 첫 픽셀을 반복하는 오류를 해결하도록 캐시된 ROI 값을 보존했습니다.",
-    "verification": "RTX PRO 6000 Blackwell에서 CPU·CUDA 비교 조합 16/16 및 Resize 회귀 테스트 117/117 통과를 확인했습니다. 동일 소스 기반 C++ 회귀 테스트는 수정 전 실패·수정 후 통과했으며, 전체 테스트는 미실시입니다.",
+    "verification": "RTX PRO 6000 Blackwell에서 CPU·CUDA 비교 조합 16/16 및 Resize 회귀 테스트 117/117을 통과했습니다. Microsoft 유지관리자의 NVIDIA H200 재검증에서 Resize·Upsample 테스트 160개가 모두 통과했으며, 공식 CI 34개 워크플로가 성공했습니다.",
     "logo": "onnxruntime.png",
     "width": 217,
     "height": 74,
