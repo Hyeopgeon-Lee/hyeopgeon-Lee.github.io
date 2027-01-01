@@ -19,6 +19,17 @@ teaching_page: true
   </div>
 </header>
 
+<section class="teaching-section" aria-labelledby="learning-videos-title">
+  <div class="teaching-section__heading">
+    <div>
+      <p class="eyebrow">공개 학습영상</p>
+      <h2 id="learning-videos-title">처음 배우는 개발, 하루 한 편씩</h2>
+    </div>
+    <p>예비 신입생과 재학생을 위한 무료 기초 학습영상입니다. 컴퓨터·개발 기초, Java, SQL, 리눅스·VMware 실습까지 4개 과정 75강을 순서대로 학습할 수 있습니다.</p>
+  </div>
+  <a class="button button--primary" href="https://ai.k-bigdata.kr/learning/">학습영상 전체 보기 <span aria-hidden="true">↗</span></a>
+</section>
+
 <section class="teaching-section" aria-labelledby="courses-title">
   <div class="teaching-section__heading">
     <div>
